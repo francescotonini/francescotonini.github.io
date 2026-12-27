@@ -5,7 +5,7 @@ title = "Francesco Tonini"
 ## About Me
 {{< figure class="avatar" src="/profile.jpg" alt="avatar">}}
 
-Francesco Tonini is an ELLIS Ph.D. candidate in Artificial Intelligence at the University of Trento, Italy, working on vision-language models for human behavior understanding. His research focuses on **Gaze Following** and **Human-Object Interaction**, with publications featured in top-tier venues such as ICCV and ACM Multimedia. During his Ph.D. Francesco contributed to the SPRING European project, where he was involved in the development and integration of software modules for socially assistive robots for gerontological healthcare. He is currently doing an internship at [Tavus](https://tavus.io), where he is working on multimodal foundation models for human understanding.
+Francesco Tonini is an ELLIS Ph.D. candidate in Artificial Intelligence at the University of Trento, Italy, working on vision-language models for human behavior understanding. His research focuses on **Gaze Following** and **Human-Object Interaction**, with publications featured in top-tier venues such as ICCV and ACM Multimedia. During his Ph.D. Francesco contributed to the SPRING European project, where he was involved in the development and integration of software modules for socially assistive robots for gerontological healthcare. He recently completed an internship at [Tavus](https://tavus.io), where he worked on multimodal foundation models for human understanding.
 
 ## Papers
 [**FineHOI: Part-Aware Dense Representations for Zero-Shot Human-Object Interaction Detection**]()   
@@ -59,7 +59,7 @@ Sep. 2016 - Jul. 2019
 
 ## Experience
 **AI Research Intern**, Tavus  
-Jun. 2026 - Current
+Jun. 2026 - Dec. 2026
 
 **Teaching Assistant, Deep Learning course**, University of Trento  
 Feb. 2024 - Sep. 2024
