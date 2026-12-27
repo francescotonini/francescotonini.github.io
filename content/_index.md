@@ -8,6 +8,10 @@ title = "Francesco Tonini"
 Francesco Tonini is an ELLIS Ph.D. candidate in Artificial Intelligence at the University of Trento, Italy, working on vision-language models for human behavior understanding. His research focuses on **Gaze Following** and **Human-Object Interaction**, with publications featured in top-tier venues such as ICCV and ACM Multimedia. During his Ph.D. Francesco contributed to the SPRING European project, where he was involved in the development and integration of software modules for socially assistive robots for gerontological healthcare. He recently completed an internship at [Tavus](https://tavus.io), where he worked on multimodal foundation models for human understanding.
 
 ## Papers
+[**LoCUS: Causally Localizing Concepts in the Weights of Vision Encoders**](https://arxiv.org/abs/2612.22145)   
+_F. Gentile, **F. Tonini**, M. Mancini, L. Vaquero, E. Ricci_   
+Preprint, 2026
+
 [**FineHOI: Part-Aware Dense Representations for Zero-Shot Human-Object Interaction Detection**]()   
 _**F. Tonini**, L. Vaquero, M. M. Derakhshani, C. G. M. Snoek, E. Ricci, C. Beyan_   
 ACM International Conference on Multimedia (ACMMM), 2026
